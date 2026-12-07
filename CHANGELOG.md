@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.0.1](https://github.com/canonical/user-verification-service/compare/v1.0.0...v1.0.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update go deps ([c9c7258](https://github.com/canonical/user-verification-service/commit/c9c725825ab2203d7aed3480ccc7340deaac8b97))
+* **deps:** update go deps ([9a687c8](https://github.com/canonical/user-verification-service/commit/9a687c81b9afc80c4786c86598bac2381380bbf3))
+* **deps:** update go deps to v1.48.0 ([d1cce12](https://github.com/canonical/user-verification-service/commit/d1cce128429d88256d496cbcc238771a6f10293c))
+* **deps:** update go deps to v1.48.0 ([#199](https://github.com/canonical/user-verification-service/issues/199)) ([d04d587](https://github.com/canonical/user-verification-service/commit/d04d5871b109de7b353e2d02d3949175b83f6353))
+* **deps:** update module github.com/go-chi/chi/v5 to v5.4.0 [security] ([deff918](https://github.com/canonical/user-verification-service/commit/deff9180078e5feeb7ef0bb7cb27c8f723652657))
+* **deps:** update module github.com/go-chi/chi/v5 to v5.5.0 ([e20784a](https://github.com/canonical/user-verification-service/commit/e20784a240a4669d0b8f01ed6e92d65e0d1b4ef8))
+* **deps:** update module github.com/go-chi/chi/v5 to v5.5.0 ([#197](https://github.com/canonical/user-verification-service/issues/197)) ([41b2e18](https://github.com/canonical/user-verification-service/commit/41b2e183189e705cb0928a0bef0875421d12d275))
+
 ## [1.0.0](https://github.com/canonical/user-verification-service/compare/v0.4.1...v1.0.0) (2026-10-01)
 
 
