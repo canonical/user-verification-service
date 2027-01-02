@@ -26,7 +26,7 @@ jobs:
       contents: read
     if: ${{ (github.ref == 'refs/heads/main') || (github.ref_type == 'tag') }}
     needs: [ build, unit-test ]
-    uses: canonical/identity-team/.github/workflows/_rock-gh-publish.yaml@7ca109a149fd39d889d1f66f5d2727aafefc6915 # v1.9.1
+    uses: canonical/identity-team/.github/workflows/_rock-gh-publish.yaml@9c84b05b75b4234e526f08aacd1cca3a77b7fa2c # v1.25.0
     with:
       rock: "user-verification-service"
       structure-tests-enabled: true
@@ -38,6 +38,6 @@ jobs:
       actions: read
     if: ${{ (github.ref == 'refs/heads/main') || (github.ref_type == 'tag') }}
     needs: gh-publish
-    uses: canonical/identity-team/.github/workflows/_rock-scan.yaml@7ca109a149fd39d889d1f66f5d2727aafefc6915 # v1.9.1
+    uses: canonical/identity-team/.github/workflows/_rock-scan.yaml@9c84b05b75b4234e526f08aacd1cca3a77b7fa2c # v1.25.0
     with:
       image: ${{ needs.gh-publish.outputs.image }}
